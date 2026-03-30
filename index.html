@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>fih</title>
+    <style>
+        body { margin: 0; background: #000; display: flex; height: 100vh; align-items: center; justify-content: center; overflow: hidden; }
+        video { width: 100%; height: 100%; object-fit: contain; }
+    </style>
+</head>
+<body>
+
+    <video id="miVideo" src="fihh.mp4" loop></video>
+
+    <script>
+        document.body.addEventListener('click', function() {
+            var video = document.getElementById('miVideo');
+            video.play();
+        }, { once: true });
+    </script>
+
+</body>
+</html>
